@@ -1,0 +1,41 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.env
+
+# Datasets
+data/raw/*
+data/processed/*
+data/synthetic/*
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+!data/synthetic/.gitkeep
+
+# Model artifacts
+artifacts/*
+!artifacts/.gitkeep
+*.pth
+*.pt
+*.onnx
+*.h5
+*.ckpt
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Next.js
+node_modules/
+.next/
+out/
+.vercel/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
